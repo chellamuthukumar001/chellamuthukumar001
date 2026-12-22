@@ -1,4 +1,13 @@
-<a href="https://github.com/chellamuthukumar001"><img src="assets/profile/hero.svg" width="100%" alt="Chella Muthu Kumar, Theni, India"></a>
+<h1 align="center">
+  <a href="https://raw.githubusercontent.com/chellamuthukumar001/chellamuthukumar001/main/assets/profile/showreel.mp4">
+    <img src="assets/profile/showreel.gif" alt="Chella Muthu Kumar · Full-Stack, AI Agents & Hardware showreel built with Cinetic Studio." width="752">
+  </a>
+</h1>
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/chellamuthukumar001/chellamuthukumar001/main/assets/profile/showreel.mp4"><b>Watch with sound</b></a> · 12 seconds · 720p30 ·
+  <a href="video/render_showreel.py">Source</a>
+</p>
 
 <p align="center">I build full-stack apps and <a href="https://github.com/chellamuthukumar001/Zorvex-CLI">AI agents</a>, and connect them with <a href="https://github.com/chellamuthukumar001/forestlink">LoRa hardware</a> and robotics.</p>
 
@@ -10,14 +19,17 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/chellamuthukumar001/Zorvex-CLI"><img src="assets/profile/tile-zorvex-cli.svg" width="50%" alt="Zorvex CLI is a terminal-native AI coding agent with live diffs, /undo snapshots and MCP."></a><a href="https://github.com/chellamuthukumar001/NSCET-HMS"><img src="assets/profile/tile-nscet-hms.svg" width="50%" alt="NSCET HMS is an integrated hostel management system with 9 RBAC roles, live bed maps, attendance, fees and mess billing."></a><br>
-  <a href="https://github.com/chellamuthukumar001/omniLLM"><img src="assets/profile/tile-omnillm.svg" width="33.33%" alt="omniLLM is a zero-cost policy-enforced OpenRouter AI gateway with smart routing and fallback chains."></a><a href="https://github.com/chellamuthukumar001/forestlink"><img src="assets/profile/tile-forestlink.svg" width="33.33%" alt="ForestLink AI is an off-grid LoRa mesh and edge-AI network connecting Android and ESP32-S3 nodes."></a><a href="https://github.com/chellamuthukumar001/NSCET_FIST"><img src="assets/profile/tile-nscet-fist.svg" width="33.33%" alt="CampusIQ (NSCET_FIST) is an Academic OS for Anna University with a Groq RAG copilot and AI quiz generator."></a><br>
-  <a href="https://github.com/chellamuthukumar001/rush24hour"><img src="assets/profile/tile-rush24hour.svg" width="33.33%" alt="Autonomous dual-ESP32 agricultural rover with MobileNetV2 crop disease detection."></a><a href="https://github.com/chellamuthukumar001/research-agent"><img src="assets/profile/tile-research-agent.svg" width="33.33%" alt="AI Business Research Agent with SSE streaming, verification and CSV/JSON export."></a><a href="https://github.com/chellamuthukumar001/RForce"><img src="assets/profile/tile-rforce.svg" width="33.33%" alt="RForce is a disaster volunteer coordination platform with smart ranking and a live Leaflet operations map."></a>
+  <a href="https://github.com/chellamuthukumar001/Zorvex-CLI">Zorvex CLI</a> &nbsp;·&nbsp;
+  <a href="https://github.com/chellamuthukumar001/NSCET-HMS">NSCET HMS</a> &nbsp;·&nbsp;
+  <a href="https://github.com/chellamuthukumar001/omniLLM">omniLLM</a> &nbsp;·&nbsp;
+  <a href="https://github.com/chellamuthukumar001/forestlink">ForestLink AI</a> &nbsp;·&nbsp;
+  <a href="https://github.com/chellamuthukumar001/NSCET_FIST">CampusIQ</a> &nbsp;·&nbsp;
+  <a href="https://github.com/chellamuthukumar001/rush24hour">Auto Rover</a> &nbsp;·&nbsp;
+  <a href="https://github.com/chellamuthukumar001/research-agent">Research Agent</a> &nbsp;·&nbsp;
+  <a href="https://github.com/chellamuthukumar001/RForce">RForce</a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/chellamuthukumar001"><img src="assets/profile/connect.svg" alt="Follow Chella Muthu Kumar on GitHub"></a><br>
-  <sub>Computer Science student at Nadar Saraswathi College of Engineering and Technology.</sub>
+  <sub>Computer Science student at Nadar Saraswathi College of Engineering and Technology · Theni, India</sub><br>
+  <sub>Open for internships, freelance collaborations and open-source projects · <a href="mailto:annamayilannamayil32@gmail.com">Get in touch</a></sub>
 </p>
-
-<p align="center"><sub>Open for internships, freelance collaborations and open-source projects · <a href="mailto:annamayilannamayil32@gmail.com">Get in touch</a></sub></p>
