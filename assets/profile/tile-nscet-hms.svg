@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="423" height="206" viewBox="0 0 423 206" role="img" aria-labelledby="name">
+  <title id="name">NSCET HMS. Hostel management OS with bed maps, attendance, fees &amp; mess.</title>
+  <defs>
+    <clipPath id="card"><rect width="413" height="202" rx="14"/></clipPath>
+    <clipPath id="art"><rect width="413" height="140"/></clipPath>
+  </defs>
+  <style>
+    .t { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; font-weight: 700; font-size: 15px; letter-spacing: -0.015em; fill: #f8f8fb; }
+    .s { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; font-weight: 400; font-size: 11.5px; fill: #b9b9c1; }
+    .small { display: none; }
+    @media (max-width: 300px) {
+      .small { display: inline; }
+      .full { display: none; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+    
+      @keyframes pulseBed { 0%, 100% { fill: #1e4239; } 50% { fill: #2c6656; } }
+      .bed { animation: pulseBed 4.5s ease-in-out infinite; }
+    
+  </style>
+  <g transform="translate(5 0)" clip-path="url(#card)">
+    <rect width="413" height="202" fill="#121216"/>
+    <g clip-path="url(#art)">
+      <rect width="413" height="140" fill="#0d1716"/>
+      
+      <rect x="28" y="16" width="357" height="112" rx="10" fill="#101d1b" stroke="#233c37"/>
+      <text x="46" y="30" fill="#7bc4ab" font-family="ui-monospace, monospace" font-size="9">BLOCK A · LIVE BED MAP</text>
+      <text x="369" y="30" text-anchor="end" fill="#5e8c7e" font-family="ui-monospace, monospace" font-size="9">9 RBAC ROLES</text>
+      <rect class="bed" style="animation-delay:0.6s" x="46" y="38" width="25" height="14" rx="3.5" fill="#1e4239" stroke="#4c9982" stroke-width="1"/><rect class="bed" style="animation-delay:0.29s" x="79" y="38" width="25" height="14" rx="3.5" fill="#1e4239" stroke="#4c9982" stroke-width="1"/><rect class="bed" style="animation-delay:1.46s" x="112" y="38" width="25" height="14" rx="3.5" fill="#1e4239" stroke="#4c9982" stroke-width="1"/><rect x="145" y="38" width="25" height="14" rx="3.5" fill="#12211e" stroke="#26403a" stroke-width="1"/><rect class="bed" style="animation-delay:0.15s" x="178" y="38" width="25" height="14" rx="3.5" fill="#1e4239" stroke="#4c9982" stroke-width="1"/><rect class="bed" style="animation-delay:0.28s" x="211" y="38" width="25" height="14" rx="3.5" fill="#1e4239" stroke="#4c9982" stroke-width="1"/><rect x="244" y="38" width="25" height="14" rx="3.5" fill="#12211e" stroke="#26403a" stroke-width="1"/><rect class="bed" style="animation-delay:3.31s" x="277" y="38" width="25" height="14" rx="3.5" fill="#1e4239" stroke="#4c9982" stroke-width="1"/><rect x="310" y="38" width="25" height="14" rx="3.5" fill="#12211e" stroke="#26403a" stroke-width="1"/><rect x="343" y="38" width="25" height="14" rx="3.5" fill="#12211e" stroke="#26403a" stroke-width="1"/><rect class="bed" style="animation-delay:3.79s" x="46" y="60" width="25" height="14" rx="3.5" fill="#1e4239" stroke="#4c9982" stroke-width="1"/><rect class="bed" style="animation-delay:1.59s" x="79" y="60" width="25" height="14" rx="3.5" fill="#1e4239" stroke="#4c9982" stroke-width="1"/><rect class="bed" style="animation-delay:0.19s" x="112" y="60" width="25" height="14" rx="3.5" fill="#1e4239" stroke="#4c9982" stroke-width="1"/><rect class="bed" style="animation-delay:1.16s" x="145" y="60" width="25" height="14" rx="3.5" fill="#1e4239" stroke="#4c9982" stroke-width="1"/><rect x="178" y="60" width="25" height="14" rx="3.5" fill="#12211e" stroke="#26403a" stroke-width="1"/><rect x="211" y="60" width="25" height="14" rx="3.5" fill="#12211e" stroke="#26403a" stroke-width="1"/><rect class="bed" style="animation-delay:3.26s" x="244" y="60" width="25" height="14" rx="3.5" fill="#1e4239" stroke="#4c9982" stroke-width="1"/><rect x="277" y="60" width="25" height="14" rx="3.5" fill="#12211e" stroke="#26403a" stroke-width="1"/><rect class="bed" style="animation-delay:2.56s" x="310" y="60" width="25" height="14" rx="3.5" fill="#1e4239" stroke="#4c9982" stroke-width="1"/><rect class="bed" style="animation-delay:2.19s" x="343" y="60" width="25" height="14" rx="3.5" fill="#1e4239" stroke="#4c9982" stroke-width="1"/><rect x="46" y="82" width="25" height="14" rx="3.5" fill="#12211e" stroke="#26403a" stroke-width="1"/><rect x="79" y="82" width="25" height="14" rx="3.5" fill="#12211e" stroke="#26403a" stroke-width="1"/><rect x="112" y="82" width="25" height="14" rx="3.5" fill="#12211e" stroke="#26403a" stroke-width="1"/><rect class="bed" style="animation-delay:1.71s" x="145" y="82" width="25" height="14" rx="3.5" fill="#1e4239" stroke="#4c9982" stroke-width="1"/><rect class="bed" style="animation-delay:2.34s" x="178" y="82" width="25" height="14" rx="3.5" fill="#1e4239" stroke="#4c9982" stroke-width="1"/><rect class="bed" style="animation-delay:1.2s" x="211" y="82" width="25" height="14" rx="3.5" fill="#1e4239" stroke="#4c9982" stroke-width="1"/><rect class="bed" style="animation-delay:2.8s" x="244" y="82" width="25" height="14" rx="3.5" fill="#1e4239" stroke="#4c9982" stroke-width="1"/><rect x="277" y="82" width="25" height="14" rx="3.5" fill="#12211e" stroke="#26403a" stroke-width="1"/><rect class="bed" style="animation-delay:2.1s" x="310" y="82" width="25" height="14" rx="3.5" fill="#1e4239" stroke="#4c9982" stroke-width="1"/><rect class="bed" style="animation-delay:2.92s" x="343" y="82" width="25" height="14" rx="3.5" fill="#1e4239" stroke="#4c9982" stroke-width="1"/><rect class="bed" style="animation-delay:3.92s" x="46" y="104" width="25" height="14" rx="3.5" fill="#1e4239" stroke="#4c9982" stroke-width="1"/><rect x="79" y="104" width="25" height="14" rx="3.5" fill="#12211e" stroke="#26403a" stroke-width="1"/><rect class="bed" style="animation-delay:3.03s" x="112" y="104" width="25" height="14" rx="3.5" fill="#1e4239" stroke="#4c9982" stroke-width="1"/><rect x="145" y="104" width="25" height="14" rx="3.5" fill="#12211e" stroke="#26403a" stroke-width="1"/><rect class="bed" style="animation-delay:0.16s" x="178" y="104" width="25" height="14" rx="3.5" fill="#1e4239" stroke="#4c9982" stroke-width="1"/><rect class="bed" style="animation-delay:3.06s" x="211" y="104" width="25" height="14" rx="3.5" fill="#1e4239" stroke="#4c9982" stroke-width="1"/><rect class="bed" style="animation-delay:3.5s" x="244" y="104" width="25" height="14" rx="3.5" fill="#1e4239" stroke="#4c9982" stroke-width="1"/><rect class="bed" style="animation-delay:2.78s" x="277" y="104" width="25" height="14" rx="3.5" fill="#1e4239" stroke="#4c9982" stroke-width="1"/><rect class="bed" style="animation-delay:2.32s" x="310" y="104" width="25" height="14" rx="3.5" fill="#1e4239" stroke="#4c9982" stroke-width="1"/><rect class="bed" style="animation-delay:3.36s" x="343" y="104" width="25" height="14" rx="3.5" fill="#1e4239" stroke="#4c9982" stroke-width="1"/>
+    
+    </g>
+    <line x1="0" y1="140" x2="413" y2="140" stroke="#23232a" stroke-width="1"/>
+    <g class="full">
+      <text class="t" x="15" y="165">NSCET HMS</text>
+      <text class="s" x="15" y="185">Hostel management OS with bed maps, attendance, fees &amp; mess.</text>
+      <text x="398" y="164" text-anchor="end" fill="#8f8f99" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="500">JavaScript</text>
+    </g>
+    <g class="small">
+      <text class="t" x="206.5" y="173" text-anchor="middle" font-size="18">NSCET HMS</text>
+    </g>
+  </g>
+</svg>

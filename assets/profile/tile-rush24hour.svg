@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="282" height="172" viewBox="0 0 282 172" role="img" aria-labelledby="name">
+  <title id="name">Auto Rover. Dual-ESP32 crop disease detector.</title>
+  <defs>
+    <clipPath id="card"><rect width="272" height="168" rx="14"/></clipPath>
+    <clipPath id="art"><rect width="272" height="109"/></clipPath>
+  </defs>
+  <style>
+    .t { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; font-weight: 700; font-size: 15px; letter-spacing: -0.015em; fill: #f8f8fb; }
+    .s { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; font-weight: 400; font-size: 11.5px; fill: #b9b9c1; }
+    .small { display: none; }
+    @media (max-width: 216px) {
+      .small { display: inline; }
+      .full { display: none; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+    
+      @keyframes sweepY { 0% { transform: translateY(0); } 50% { transform: translateY(66px); } 100% { transform: translateY(0); } }
+      @keyframes pulseBox { 0%, 100% { opacity: 0.6; } 50% { opacity: 1; } }
+      .sweep { animation: sweepY 3.8s ease-in-out infinite; }
+      .box { animation: pulseBox 1.9s ease-in-out infinite; }
+    
+  </style>
+  <g transform="translate(5 0)" clip-path="url(#card)">
+    <rect width="272" height="168" fill="#121216"/>
+    <g clip-path="url(#art)">
+      <rect width="272" height="109" fill="#1b1214"/>
+      
+      <g stroke="#3b262a" stroke-width="1">
+        <line x1="36" y1="22" x2="236" y2="22"/><line x1="36" y1="44" x2="236" y2="44"/>
+        <line x1="36" y1="66" x2="236" y2="66"/><line x1="36" y1="88" x2="236" y2="88"/>
+        <line x1="64" y1="14" x2="64" y2="96"/><line x1="112" y1="14" x2="112" y2="96"/>
+        <line x1="160" y1="14" x2="160" y2="96"/><line x1="208" y1="14" x2="208" y2="96"/>
+      </g>
+      <circle cx="136" cy="55" r="14" fill="#2c3d2d" stroke="#7bd68d" stroke-width="1.2"/>
+      <circle cx="88" cy="66" r="7" fill="#3a2125" stroke="#ff744e" stroke-width="1"/>
+      <circle cx="186" cy="40" r="8" fill="#2c3d2d" stroke="#7bd68d" stroke-width="1"/>
+      <g class="box">
+        <path d="M114 39 L114 33 L120 33 M152 33 L158 33 L158 39 M158 71 L158 77 L152 77 M120 77 L114 77 L114 71" fill="none" stroke="#ff9d7a" stroke-width="1.8" stroke-linecap="round"/>
+      </g>
+      <line class="sweep" x1="36" y1="22" x2="236" y2="22" stroke="#ff744e" stroke-width="1.5" opacity="0.65"/>
+    
+    </g>
+    <line x1="0" y1="109" x2="272" y2="109" stroke="#23232a" stroke-width="1"/>
+    <g class="full">
+      <text class="t" x="15" y="134">Auto Rover</text>
+      <text class="s" x="15" y="154">Dual-ESP32 crop disease detector.</text>
+      <g transform="translate(227 124)">
+          <polygon points="5,0 6.5,3.5 10.2,3.8 7.4,6.2 8.2,9.8 5,7.9 1.8,9.8 2.6,6.2 -0.2,3.8 3.5,3.5" fill="#ffd28c"/>
+          <text x="14" y="9" fill="#e8e8ec" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600">1</text>
+        </g>
+    </g>
+    <g class="small">
+      <text class="t" x="136.0" y="142" text-anchor="middle" font-size="18">Auto Rover</text>
+    </g>
+  </g>
+</svg>

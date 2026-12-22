@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="282" height="172" viewBox="0 0 282 172" role="img" aria-labelledby="name">
+  <title id="name">RForce. Disaster volunteer map &amp; coordination.</title>
+  <defs>
+    <clipPath id="card"><rect width="272" height="168" rx="14"/></clipPath>
+    <clipPath id="art"><rect width="272" height="109"/></clipPath>
+  </defs>
+  <style>
+    .t { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; font-weight: 700; font-size: 15px; letter-spacing: -0.015em; fill: #f8f8fb; }
+    .s { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; font-weight: 400; font-size: 11.5px; fill: #b9b9c1; }
+    .small { display: none; }
+    @media (max-width: 216px) {
+      .small { display: inline; }
+      .full { display: none; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+    
+      @keyframes ping { 0% { r: 4px; opacity: 0.7; } 100% { r: 16px; opacity: 0; } }
+      .pin { animation: ping 2.6s ease-out infinite; }
+      .p2 { animation-delay: 0.8s; }
+      .p3 { animation-delay: 1.6s; }
+    
+  </style>
+  <g transform="translate(5 0)" clip-path="url(#card)">
+    <rect width="272" height="168" fill="#121216"/>
+    <g clip-path="url(#art)">
+      <rect width="272" height="109" fill="#10191f"/>
+      
+      <g stroke="#1c2f3b" stroke-width="1">
+        <path d="M0 30 Q80 18 140 52 T272 36" fill="none"/>
+        <path d="M0 78 Q90 60 165 82 T272 64" fill="none"/>
+        <path d="M62 0 Q78 55 54 109" fill="none"/>
+        <path d="M196 0 Q174 52 212 109" fill="none"/>
+      </g>
+      <path d="M74 68 L138 42 L196 72" fill="none" stroke="#5ec2e6" stroke-width="1.5" stroke-dasharray="4 3"/>
+      <circle class="pin p1" cx="74" cy="68" r="7" fill="#5ec2e6" opacity="0.35"/>
+      <circle cx="74" cy="68" r="4" fill="#5ec2e6"/>
+      <circle class="pin p2" cx="138" cy="42" r="7" fill="#ff744e" opacity="0.35"/>
+      <circle cx="138" cy="42" r="4.5" fill="#ff744e"/>
+      <circle class="pin p3" cx="196" cy="72" r="7" fill="#85ebbc" opacity="0.35"/>
+      <circle cx="196" cy="72" r="4" fill="#85ebbc"/>
+    
+    </g>
+    <line x1="0" y1="109" x2="272" y2="109" stroke="#23232a" stroke-width="1"/>
+    <g class="full">
+      <text class="t" x="15" y="134">RForce</text>
+      <text class="s" x="15" y="154">Disaster volunteer map &amp; coordination.</text>
+      <text x="257" y="133" text-anchor="end" fill="#8f8f99" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="500">JavaScript</text>
+    </g>
+    <g class="small">
+      <text class="t" x="136.0" y="142" text-anchor="middle" font-size="18">RForce</text>
+    </g>
+  </g>
+</svg>
