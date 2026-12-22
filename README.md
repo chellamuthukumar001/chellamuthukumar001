@@ -1,4 +1,4 @@
-<a href="https://github.com/chellamuthukumar001"><img src="assets/profile/hero.svg" width="100%" alt="Chella Muthu Kumar, Theni, India"></a>
+<a href="https://github.com/chellamuthukumar001"><img src="assets/profile/hero.svg?v=2" width="100%" alt="Chella Muthu Kumar, Theni, India"></a>
 
 <p align="center">I build <a href="https://github.com/chellamuthukumar001/Zorvex-CLI">AI agents</a> and zero-cost LLM systems, and connect them with <a href="https://github.com/chellamuthukumar001/forestlink">LoRa hardware</a> and robotics.</p>
 
