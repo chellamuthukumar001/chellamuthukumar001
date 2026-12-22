@@ -24,4 +24,4 @@
   <sub>Computer Science student at Nadar Saraswathi College of Engineering and Technology.</sub>
 </p>
 
-<p align="center"><sub>Films built with <a href="https://github.com/Leonxlnx/cinetic">Cinetic v3</a> · Editable source in <a href="video/render_v3_films.py">video/render_v3_films.py</a></sub></p>
+<p align="center"><sub>Films built with <a href="https://github.com/Leonxlnx/cinetic">Cinetic v3</a> · Editable source in <a href="video/render_nomad_series.py">video/render_nomad_series.py</a></sub></p>
