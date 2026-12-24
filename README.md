@@ -1,12 +1,11 @@
 <a href="https://github.com/chellamuthukumar001"><img src="assets/profile/hero.svg?v=2" width="100%" alt="Chella Muthu Kumar, Theni, India"></a>
 
-<p align="center">I build <a href="https://github.com/chellamuthukumar001/Zorvex-CLI">AI agents</a> and zero-cost LLM systems, and connect them with <a href="https://github.com/chellamuthukumar001/forestlink">LoRa hardware</a> and robotics.</p>
+<p align="center">AI Engineer building <a href="https://github.com/chellamuthukumar001/Zorvex-CLI">autonomous agents</a>, <a href="https://github.com/chellamuthukumar001/omniLLM">LLM routing infrastructure</a>, and <a href="https://github.com/chellamuthukumar001/forestlink">edge-AI systems</a> for the real world.</p>
 
 <p align="center">
   <a href="https://github.com/chellamuthukumar001">github.com/chellamuthukumar001</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/chellamuthu-kumar-4ab4373a0/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://instagram.com/cmk3454">Instagram</a> &nbsp;·&nbsp;
-  <a href="mailto:annamayilannamayil32@gmail.com">annamayilannamayil32@gmail.com</a>
+  <a href="https://instagram.com/cmk3454">Instagram</a>
 </p>
 
 <p align="center">
